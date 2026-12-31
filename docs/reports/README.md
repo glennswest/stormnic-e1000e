@@ -26,3 +26,4 @@ One row per stormcos epic snapshot (stormcentral#2035): this repository's code a
 | [2026-12-27](https://github.com/glennswest/stormcos/blob/HEAD/docs/reports/stormcos-size-report-2026-12-27.pdf) | Sunday | 3,679 | 49 | 7.2 | 511 | no commits |
 | [2026-12-29](https://github.com/glennswest/stormcos/blob/HEAD/docs/reports/stormcos-size-report-2026-12-29.pdf) | Tuesday | 3,679 | 49 | 7.2 | 511 | no commits |
 | [2026-12-30](https://github.com/glennswest/stormcos/blob/HEAD/docs/reports/stormcos-size-report-2026-12-30.pdf) | Wednesday | 3,679 | 49 | 7.2 | 511 | no commits |
+| [2026-12-31](https://github.com/glennswest/stormcos/blob/HEAD/docs/reports/stormcos-size-report-2026-12-31.pdf) | Thursday | 3,679 | 49 | 7.2 | 511 | no commits |
